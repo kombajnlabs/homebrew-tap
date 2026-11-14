@@ -1,5 +1,5 @@
-module Kombajnpdf
-  class Pic2pdf < Formula
+
+  class Kombajnpdf::Pic2pdf < Formula
     desc "Narzędzie CLI do konwersji zdjęć do formatu PDF"
     homepage "https://github.com/kombajnlabs/kombajnpdf.pic2pdf"
     version "1.0.0"
@@ -34,4 +34,3 @@ module Kombajnpdf
       system "#{bin}/pic2pdf", "--help"
     end
   end
-end

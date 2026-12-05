@@ -5,23 +5,23 @@ class KombajnpdfPng2jpeg < Formula
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/kombajnlabs/kombajnpdf.png2jpeg/releases/download/v1.0.0/png2jpeg_1.0.0_darwin_amd64.tar.gz"
-      sha256 "b9025c7dab8c3caaa00fbedf8b3b57ee4e91127853f4664545fcf8295ea2e88c"
+      url "https://github.com/kombajnlabs/kombajnpdf.png2jpeg/releases/download/v1.1.0/png2jpeg_1.1.0_darwin_amd64.tar.gz"
+      sha256 "c60eba5799a484698241914aed0ebad5f3fc0d2a989e80b1ce99ffa29758b505"
     end
     if Hardware::CPU.arm?
-      url "https://github.com/kombajnlabs/kombajnpdf.png2jpeg/releases/download/v1.0.0/png2jpeg_1.0.0_darwin_arm64.tar.gz"
-      sha256 "13cfca8a9cfb7d2cf10e7785760c8a25b72878f9dea6594ef9784d8169d6c724"
+      url "https://github.com/kombajnlabs/kombajnpdf.png2jpeg/releases/download/v1.1.0/png2jpeg_1.1.0_darwin_arm64.tar.gz"
+      sha256 "bec83fac5eeecbd0990fd475c2330118e5287d96d7196ec802b4300eb8dc82d5"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/kombajnlabs/kombajnpdf.png2jpeg/releases/download/v1.0.0/png2jpeg_1.0.0_linux_amd64.tar.gz"
-      sha256 "9767aefb17b77095a2e4b7970d921d21e453f34aa568ef489169cc46d857b6f2"
+      url "https://github.com/kombajnlabs/kombajnpdf.png2jpeg/releases/download/v1.1.0/png2jpeg_1.1.0_linux_amd64.tar.gz"
+      sha256 "867ab6cf885c1b54ba4a430d1333a7fab2cd05abb82088024b104a300be6fa60"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kombajnlabs/kombajnpdf.png2jpeg/releases/download/v1.0.0/png2jpeg_1.0.0_linux_arm64.tar.gz"
-      sha256 "cb550bce69b1130cbef9ca20633db6e9580bc1f8969df8e09c2fc0ab3b06b0e4"
+      url "https://github.com/kombajnlabs/kombajnpdf.png2jpeg/releases/download/v1.1.0/png2jpeg_1.1.0_linux_arm64.tar.gz"
+      sha256 "12ff69b4e61ef3269f0f697b324e12aac1fbd2890e22ca8092c322823bf907e8"
     end
   end
 

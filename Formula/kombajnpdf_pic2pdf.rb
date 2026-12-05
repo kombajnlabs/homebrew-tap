@@ -1,27 +1,27 @@
 class KombajnpdfPic2pdf < Formula
   desc "Narzędzie CLI do konwersji zdjęć do formatu PDF"
   homepage "https://github.com/kombajnlabs/kombajnpdf.pic2pdf"
-  version "1.0.0"
+  version "1.1.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/kombajnlabs/kombajnpdf.pic2pdf/releases/download/v1.0.0/pic2pdf_1.0.0_darwin_amd64.tar.gz"
-      sha256 "f60490a3afeee07152321aff06f1774d584e58b5572bd15765644541143c06a9"
+      url "https://github.com/kombajnlabs/kombajnpdf.pic2pdf/releases/download/#{version}/pic2pdf_#{version}_darwin_amd64.tar.gz"
+      sha256 "bc73ca95853c2836540f8a5474e9c19dbaf71721cb6aff276cb4e8d2fef6b451"
     end
     if Hardware::CPU.arm?
-      url "https://github.com/kombajnlabs/kombajnpdf.pic2pdf/releases/download/v1.0.0/pic2pdf_1.0.0_darwin_arm64.tar.gz"
-      sha256 "0184961fa47bbc66ee104ef114acd6431206f21ec4e9a552b0f49b4729b4295e"
+      url "https://github.com/kombajnlabs/kombajnpdf.pic2pdf/releases/download/#{version}/pic2pdf_#{version}_darwin_arm64.tar.gz"
+      sha256 "36d59cbe20130ce7f7b844fae14c96a05e54860c7bdce3c7488d7981662be286"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/kombajnlabs/kombajnpdf.pic2pdf/releases/download/v1.0.0/pic2pdf_1.0.0_linux_amd64.tar.gz"
-      sha256 "fe7beb3f3dfd0b95a76902ffbf908d064bbaf0bc486caf4bd84627b93706e6e2"
+      url "https://github.com/kombajnlabs/kombajnpdf.pic2pdf/releases/download/#{version}/pic2pdf_#{version}_linux_amd64.tar.gz"
+      sha256 "5d7373f44cb3b6cb10527918267fa4e3fd108d680fb6ba88e7388dd1fdee266f"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kombajnlabs/kombajnpdf.pic2pdf/releases/download/v1.0.0/pic2pdf_1.0.0_linux_arm64.tar.gz"
-      sha256 "555b36914db44f6b4b136beccf6a1709c569e0632088a2a5fef9721afd755f3c"
+      url "https://github.com/kombajnlabs/kombajnpdf.pic2pdf/releases/download/#{version}/pic2pdf_#{version}_linux_arm64.tar.gz"
+      sha256 "8242dbe39097450ff3fdee8c45a078f7ed57936c7ddea00bde6cc972ecb8db9c"
     end
   end
 

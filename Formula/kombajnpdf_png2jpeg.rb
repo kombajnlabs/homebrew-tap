@@ -1,7 +1,7 @@
 class KombajnpdfPng2jpeg < Formula
   desc "Narzędzie CLI do konwersji plików .png na .jpeg i vice-versa"
   homepage "https://github.com/kombajnlabs/kombajnpdf.png2jpeg"
-  version "1.0.0"
+  version "1.1.0"
 
   on_macos do
     if Hardware::CPU.intel?
